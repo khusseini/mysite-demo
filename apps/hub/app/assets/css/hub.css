@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+@import "@versa-stack/nuxt-pagekit-library-nuxt-ui/focus.css";
+@import "@versa-stack/nuxt-pagekit-library-nuxt-ui/theme-kits.css";
+@import "@versa-stack/nuxt-pagekit-editor/formkit.css";
+
+/* The hub's panels are sized against the viewport, so the document has to
+   BE the viewport: without this the shell keeps growing past the window and
+   the UI ends up taller than the browser.
+
+   The layer ships the same rule in app/assets/main.css, but its package
+   exports do not expose that file, so nothing can import it -- hence the copy
+   here rather than an import. */
+body {
+  min-height: 100vh;
+  height: 100vh;
+}

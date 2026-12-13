@@ -1,0 +1,21 @@
+{
+  "dependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@versa-stack/nuxt-pagekit-renderer": "1.0.0-alpha.213",
+    "@versa-stack/nuxt-pagekit-viewer": "1.0.0-alpha.213",
+    "@versa-stack/openapi-pagekit": "1.0.0-alpha.213",
+    "nuxt": "^4.1.2",
+    "vue": "^3.5.22",
+    "vue-router": "^4.5.1"
+  },
+  "name": "nuxt-pagekit-viewer",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxi generate",
+    "postinstall": "nuxt prepare",
+    "preview": "nuxt preview"
+  },
+  "type": "module"
+}

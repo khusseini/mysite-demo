@@ -1,0 +1,58 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+@import "@versa-stack/nuxt-pagekit-library-nuxt-ui/focus.css";
+@import "@versa-stack/nuxt-pagekit-library-nuxt-ui/theme-kits.css";
+
+:root {
+  --ui-text-dimmed: oklch(70.4% 0.04 256.788);
+  --ui-text-muted: oklch(55.4% 0.046 257.417);
+  --ui-text-toned: oklch(44.6% 0.043 257.281);
+  --ui-text: oklch(37.2% 0.044 257.287);
+  --ui-text-highlighted: oklch(20.8% 0.042 265.755);
+  --ui-text-inverted: #fff;
+
+  --ui-bg: #fff;
+  --ui-bg-muted: oklch(98.4% 0.003 247.858);
+  --ui-bg-elevated: oklch(96.8% 0.007 247.896);
+  --ui-bg-accented: oklch(92.9% 0.013 255.508);
+  --ui-bg-inverted: oklch(20.8% 0.042 265.755);
+
+  --ui-border: oklch(92.9% 0.013 255.508);
+  --ui-border-muted: oklch(92.9% 0.013 255.508);
+  --ui-border-accented: oklch(86.9% 0.022 252.894);
+  --ui-border-inverted: oklch(20.8% 0.042 265.755);
+
+  --ui-primary: oklch(72.3% 0.219 149.579);
+  --ui-secondary: oklch(62.3% 0.214 259.815);
+  --ui-success: oklch(72.3% 0.219 149.579);
+  --ui-warning: oklch(79.5% 0.184 86.047);
+  --ui-error: oklch(63.7% 0.237 25.331);
+  --ui-info: oklch(62.3% 0.214 259.815);
+}
+
+.dark {
+  --ui-text-dimmed: oklch(55.4% 0.046 257.417);
+  --ui-text-muted: oklch(70.4% 0.04 256.788);
+  --ui-text-toned: oklch(86.9% 0.022 252.894);
+  --ui-text: oklch(92.9% 0.013 255.508);
+  --ui-text-highlighted: #fff;
+  --ui-text-inverted: oklch(20.8% 0.042 265.755);
+
+  --ui-bg: oklch(20.8% 0.042 265.755);
+  --ui-bg-muted: oklch(27.9% 0.041 260.031);
+  --ui-bg-elevated: oklch(27.9% 0.041 260.031);
+  --ui-bg-accented: oklch(37.2% 0.044 257.287);
+  --ui-bg-inverted: #fff;
+
+  --ui-border: oklch(27.9% 0.041 260.031);
+  --ui-border-muted: oklch(37.2% 0.044 257.287);
+  --ui-border-accented: oklch(37.2% 0.044 257.287);
+  --ui-border-inverted: #fff;
+
+  --ui-primary: oklch(79.2% 0.209 151.711);
+  --ui-secondary: oklch(70.7% 0.165 254.624);
+  --ui-success: oklch(79.2% 0.209 151.711);
+  --ui-warning: oklch(85.2% 0.199 91.936);
+  --ui-error: oklch(70.4% 0.191 22.216);
+  --ui-info: oklch(70.7% 0.165 254.624);
+}

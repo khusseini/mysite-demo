@@ -1,0 +1,16 @@
+{
+  "name": "nuxt-pagekit-project",
+  "overrides": {
+    "@nuxt/ui": "4.11.3",
+    "@versa-stack/v-craft": "https://registry.npmjs.org/@versa-stack/v-craft/-/v-craft-2.0.0-alpha.11.tgz",
+    "pinia": "^3.0.4"
+  },
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev.mjs"
+  },
+  "workspaces": [
+    "apps/hub",
+    "apps/viewer"
+  ]
+}

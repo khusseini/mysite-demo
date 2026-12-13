@@ -1,0 +1,17 @@
+# Changes here will be overwritten by Copier
+_commit: v0.2.1
+_src_path: ssh://git@github.com/versa-stack/pagekit-app-template.git
+content_api_package: github.com/versa-stack/pagekit-api/cmd/pagekit-api@v0.1.1
+go_private: github.com/versa-stack/*
+hub_extensions: []
+hub_layers: []
+hub_nuxt_config: {}
+hub_packages: {}
+npm_registry: https://npm.pkg.github.com
+npm_registry_name: GitHub Packages
+pagekit_version: 1.0.0-alpha.213
+static: false
+viewer_extensions: []
+viewer_layers: []
+viewer_nuxt_config: {}
+viewer_packages: {}
