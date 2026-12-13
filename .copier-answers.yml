@@ -3,15 +3,22 @@ _commit: v0.2.1
 _src_path: ssh://git@github.com/versa-stack/pagekit-app-template.git
 content_api_package: github.com/versa-stack/pagekit-api/cmd/pagekit-api@v0.1.1
 go_private: github.com/versa-stack/*
-hub_extensions: []
-hub_layers: []
+hub_extensions:
+- '@versa-stack/nuxt-pagekit-library-nuxt-ui'
+hub_layers:
+- '@versa-stack/nuxt-pagekit-admin'
 hub_nuxt_config: {}
-hub_packages: {}
+hub_packages:
+    '@versa-stack/nuxt-pagekit-admin': 0.1.7
+    '@versa-stack/nuxt-pagekit-library-nuxt-ui': 1.0.0-alpha.218
 npm_registry: https://npm.pkg.github.com
 npm_registry_name: GitHub Packages
-pagekit_version: 1.0.0-alpha.213
+pagekit_version: 1.0.0-alpha.218
 static: false
-viewer_extensions: []
+viewer_extensions:
+- '@versa-stack/nuxt-pagekit-library-nuxt-ui'
 viewer_layers: []
 viewer_nuxt_config: {}
-viewer_packages: {}
+viewer_packages:
+    '@nuxt/ui': ^4.10.0
+    '@versa-stack/nuxt-pagekit-library-nuxt-ui': 1.0.0-alpha.218

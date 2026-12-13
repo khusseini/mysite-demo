@@ -1,2 +1,5 @@
 @import "tailwindcss";
+@import "@nuxt/ui";
+@import "@versa-stack/nuxt-pagekit-library-nuxt-ui/focus.css";
+@import "@versa-stack/nuxt-pagekit-library-nuxt-ui/theme-kits.css";
 @source "../../../.nuxt/tailwind-content-safelist.txt";

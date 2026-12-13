@@ -264,8 +264,22 @@ export default defineNuxtConfig({
   compatibilityDate: "2025-07-15",
   extends: ["@versa-stack/nuxt-pagekit-viewer"],
   modules: [
+    "@nuxt/ui",
+    "@versa-stack/nuxt-pagekit-library-nuxt-ui/nuxt",
     (_options: unknown, nuxt: any) => {
       i18n = nuxt.options.i18n ?? {};
+    },
+    // Only the Nuxt UI locales this site speaks, not all of them in the entry chunk.
+    (_options: unknown, nuxt: any) => {
+      nuxt.options.build?.templates?.push({
+        filename: "pagekit-ui-locales.mjs",
+        async getContents() {
+          const all = Object.keys(await import("@nuxt/ui/locale"));
+          const codes = (nuxt.options.i18n?.locales ?? []).map((l: string | { code: string }) => (typeof l === "string" ? l : l.code));
+          const names = [...new Set(["en", ...codes.map((c: string) => c.toLowerCase().replace(/-/g, "_"))])].filter((n) => all.includes(n));
+          return "export { " + names.join(", ") + ' } from "@nuxt/ui/locale";\n';
+        },
+      });
     },
   ],
   // dirs is named: an object without it scans no components of the app's own.

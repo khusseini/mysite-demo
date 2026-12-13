@@ -4,6 +4,7 @@ import tailwindcss from "@tailwindcss/vite";
 export default defineNuxtConfig({
   compatibilityDate: "2025-07-15",
   extends: [
+    "@versa-stack/nuxt-pagekit-admin",
     "@versa-stack/nuxt-pagekit-editor",
     "@versa-stack/nuxt-pagekit-mcp",
   ],
